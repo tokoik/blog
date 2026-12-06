@@ -45,7 +45,7 @@ published: true
     </ul>
     <h2>講義資料</h2>
     <ul>
-      <li><a href="/gg/">ゲームグラフィックス特論</a>(<a href="/gg.pdf">PDF</a>)</li>
+      <li><a href="/gg/">ゲームグラフィックス特論</a> (<a href="/gg.pdf">PDF</a>)</li>
       <li><a href="/cg/">コンピュータグラフィックス</a></li>
       <li><a href="/cgpe/">CG 制作演習</a>:
         <a href="https://1drv.ms/b/c/97b5162e87b0c344/IQBEw7CHLha1IICXv4gDAAAAAbixVF-19IhBls8pfmQic_k?e=qy6sAS">2020 年</a>,
